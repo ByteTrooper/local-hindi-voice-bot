@@ -1,0 +1,10 @@
+bots_dir: ..
+scenarios_dir: scenarios
+concurrency: 1
+runs_dir: ../results/runs
+record: false
+spawn: "{python} {bot} --port {port}"
+
+suite:
+  - bot: bot.py
+    scenarios: [scripted/negative_control]

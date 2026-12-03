@@ -1,0 +1,11 @@
+# Run: ./run.sh   (see README). Needs llama-server up; run.sh starts it.
+bots_dir: ..
+scenarios_dir: scenarios
+concurrency: 1
+runs_dir: ../results/runs
+record: false
+spawn: "{python} {bot} --port {port}"
+
+suite:
+  - bot: bot.py
+    scenarios: [scripted/appointment]

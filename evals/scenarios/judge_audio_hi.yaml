@@ -1,0 +1,9 @@
+modality: audio
+eval:
+  service: ollama
+  model: local
+  endpoint: http://127.0.0.1:8081/v1
+transcription:
+  service: whisper
+  model: small
+  language: hi

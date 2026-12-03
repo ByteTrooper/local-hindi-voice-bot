@@ -1,0 +1,29 @@
+2026-12-03 10:04:20.140 | INFO     | pipecat:<module>:54 - ᓚᘏᗢ Pipecat 1.17.1.dev255 (Python 3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]) ᓚᘏᗢ
+Scripted scenarios:
+  appointment/switch_back_to_english:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+
+Settings:
+  runs        -> 10 (1 eval x 10 attempts)
+  concurrency -> 1
+  recording   -> off
+
+  ✓ bot.py appointment/switch_back_to_english #1 (58931ms)
+  ✓ bot.py appointment/switch_back_to_english #2 (47431ms)
+  ✓ bot.py appointment/switch_back_to_english #3 (31640ms)
+  ✓ bot.py appointment/switch_back_to_english #4 (29621ms)
+  ✓ bot.py appointment/switch_back_to_english #5 (25187ms)
+  ✓ bot.py appointment/switch_back_to_english #6 (24280ms)
+  ✓ bot.py appointment/switch_back_to_english #7 (29457ms)
+  ✓ bot.py appointment/switch_back_to_english #8 (23862ms)
+  ✓ bot.py appointment/switch_back_to_english #9 (28075ms)
+  ✓ bot.py appointment/switch_back_to_english #10 (23038ms)
+
+  Pass rate:
+  bot.py  appointment/switch_back_to_english    10/10 (100%)  5m 24s
+
+  10/10 passed  ·  5m 24s
+  logs: ./results/runs/v4-switch_back_to_english
+  results: ./results/runs/v4-switch_back_to_english/results.jsonl
+

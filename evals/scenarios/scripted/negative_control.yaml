@@ -1,0 +1,24 @@
+name: negative_control
+
+# Must FAIL: the caller confirms but the check demands a reschedule. Proves a
+# check can fail, so a pass elsewhere means something.
+
+judge: !include ../judge_text.yaml
+
+scenarios:
+  - name: wrong_tool_expected
+    turns:
+      - expect:
+          - event: response
+            text_matches: ['(?i)appointment']
+      - user: "Yes, I will be there."
+        expect:
+          - event: function_call
+            calls:
+              - name: reschedule_appointment
+                args: { day: Friday }
+  - name: english_reply_expected_in_hindi
+    turns:
+      - expect:
+          - event: response
+            text_matches: ['[ऀ-ॿ]']

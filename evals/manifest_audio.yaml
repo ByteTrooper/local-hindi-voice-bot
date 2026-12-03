@@ -1,0 +1,10 @@
+bots_dir: ..
+scenarios_dir: scenarios
+concurrency: 1
+runs_dir: ../results/runs
+record: true
+spawn: "{python} {bot} --port {port}"
+
+suite:
+  - bot: bot.py
+    scenarios: [scripted/appointment_audio]

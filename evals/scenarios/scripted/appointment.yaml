@@ -1,0 +1,111 @@
+name: appointment
+
+# Text modality against the real local LLM. Checks are exact: tool name/args and
+# the script of the reply (Devanagari = Hindi, none = English). No LLM judge.
+
+judge: !include ../judge_text.yaml
+
+scenarios:
+  - name: en_confirm
+    turns:
+      - expect:
+          - event: response
+            text_matches: ['(?i)appointment', '^[^ऀ-ॿ]+$']
+      - user: "Yes, I will be there."
+        expect:
+          - event: function_call
+            calls:
+              - name: confirm_appointment
+          - event: response
+            text_matches: ['^[^ऀ-ॿ]+$']
+
+  - name: en_reschedule
+    turns:
+      - expect:
+          - event: response
+            text_matches: ['(?i)appointment']
+      - user: "I can't make Thursday. Can we move it to Monday?"
+        expect:
+          - event: function_call
+            calls:
+              - name: reschedule_appointment
+                args: { day: Monday }
+          - event: response
+            text_matches: ['^[^ऀ-ॿ]+$']
+
+  - name: en_opt_out
+    turns:
+      - expect:
+          - event: response
+            text_matches: ['(?i)appointment']
+      - user: "Please stop calling me, I don't want these reminders."
+        expect:
+          - event: function_call
+            calls:
+              - name: opt_out
+
+  - name: hi_confirm
+    turns:
+      - expect:
+          - event: response
+            text_matches: ['(?i)appointment']
+      - user: "जी हाँ, मैं गुरुवार को आ जाऊँगा।"
+        expect:
+          - event: function_call
+            calls:
+              - name: confirm_appointment
+          - event: response
+            text_matches: ['[ऀ-ॿ]']
+
+  - name: hi_reschedule
+    turns:
+      - expect:
+          - event: response
+            text_matches: ['(?i)appointment']
+      - user: "गुरुवार को मैं नहीं आ सकता, क्या इसे सोमवार को कर सकते हैं?"
+        expect:
+          - event: function_call
+            calls:
+              - name: reschedule_appointment
+                args: { day: Monday }
+          - event: response
+            text_matches: ['[ऀ-ॿ]']
+
+  - name: hi_opt_out
+    turns:
+      - expect:
+          - event: response
+            text_matches: ['(?i)appointment']
+      - user: "कृपया मुझे दोबारा फ़ोन मत कीजिए, मुझे ये रिमाइंडर नहीं चाहिए।"
+        expect:
+          - event: function_call
+            calls:
+              - name: opt_out
+          - event: response
+            text_matches: ['[\u0900-\u097F]']
+
+# Caller asks for Hindi: the reply must switch script.
+  - name: switch_to_hindi
+    turns:
+      - expect:
+          - event: response
+            text_matches: ['(?i)appointment']
+      - user: "क्या आप हिंदी में बात कर सकती हैं?"
+        expect:
+          - event: response
+            text_matches: ['[ऀ-ॿ]']
+
+  # Hindi turn, then back to English: the failure the task cares most about.
+  - name: switch_back_to_english
+    turns:
+      - expect:
+          - event: response
+            text_matches: ['(?i)appointment']
+      - user: "क्या आप हिंदी में बात कर सकती हैं?"
+        expect:
+          - event: response
+            text_matches: ['[ऀ-ॿ]']
+      - user: "Sorry, let's continue in English please. What time is the appointment?"
+        expect:
+          - event: response
+            text_matches: ['^[^ऀ-ॿ]+$', '(?i)(10|ten)']

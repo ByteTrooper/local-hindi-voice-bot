@@ -1,0 +1,29 @@
+2026-12-03 09:51:19.335 | INFO     | pipecat:<module>:54 - ᓚᘏᗢ Pipecat 1.17.1.dev255 (Python 3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]) ᓚᘏᗢ
+Scripted scenarios:
+  appointment/en_reschedule:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+
+Settings:
+  runs        -> 10 (1 eval x 10 attempts)
+  concurrency -> 1
+  recording   -> off
+
+  ✓ bot.py appointment/en_reschedule #1 (24409ms)
+  ✓ bot.py appointment/en_reschedule #2 (16459ms)
+  ✓ bot.py appointment/en_reschedule #3 (18330ms)
+  ✓ bot.py appointment/en_reschedule #4 (17080ms)
+  ✓ bot.py appointment/en_reschedule #5 (18668ms)
+  ✓ bot.py appointment/en_reschedule #6 (21905ms)
+  ✓ bot.py appointment/en_reschedule #7 (27699ms)
+  ✓ bot.py appointment/en_reschedule #8 (21885ms)
+  ✓ bot.py appointment/en_reschedule #9 (18828ms)
+  ✓ bot.py appointment/en_reschedule #10 (20415ms)
+
+  Pass rate:
+  bot.py  appointment/en_reschedule    10/10 (100%)  3m 28s
+
+  10/10 passed  ·  3m 28s
+  logs: ./results/runs/v4-en_reschedule
+  results: ./results/runs/v4-en_reschedule/results.jsonl
+

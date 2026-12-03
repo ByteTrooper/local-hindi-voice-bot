@@ -1,0 +1,5 @@
+modality: audio
+speech:
+  factory: factories.user_voice
+  voice: local
+  sample_rate: 16000

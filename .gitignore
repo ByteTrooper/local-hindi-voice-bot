@@ -1,0 +1,6 @@
+models/
+bin/
+__pycache__/
+*.log
+.venv/
+results/runs/

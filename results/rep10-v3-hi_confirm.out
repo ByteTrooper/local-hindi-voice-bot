@@ -1,0 +1,53 @@
+2026-12-03 01:36:42.097 | INFO     | pipecat:<module>:54 - ᓚᘏᗢ Pipecat 1.17.1.dev255 (Python 3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]) ᓚᘏᗢ
+Scripted scenarios:
+  appointment/hi_confirm:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+
+Settings:
+  runs        -> 10 (1 eval x 10 attempts)
+  concurrency -> 1
+  recording   -> off
+
+  ✗ bot.py appointment/hi_confirm #1 1/2 turns (29770ms)
+  ✗ bot.py appointment/hi_confirm #2 1/2 turns (24476ms)
+  ✗ bot.py appointment/hi_confirm #3 1/2 turns (71363ms)
+  ✗ bot.py appointment/hi_confirm #4 1/2 turns (22568ms)
+  ✗ bot.py appointment/hi_confirm #5 1/2 turns (33841ms)
+  ✗ bot.py appointment/hi_confirm #6 (20001ms)
+  ✗ bot.py appointment/hi_confirm #7 1/2 turns (24035ms)
+  ✗ bot.py appointment/hi_confirm #8 1/2 turns (24319ms)
+  ✗ bot.py appointment/hi_confirm #9 (16871ms)
+  ✗ bot.py appointment/hi_confirm #10 1/2 turns (25136ms)
+
+  Pass rate:
+  bot.py  appointment/hi_confirm       0/10 (0%)  4m 55s
+
+  Failures (10 of 10):
+
+  ✗ bot.py appointment/hi_confirm #1 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Your appointment on Thursday at 10 AM is confirmed. Have a nice day!' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_confirm #2 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Great, your appointment has been confirmed for Thursday at 10 AM. Have a nice day!' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_confirm #3 1/2 turns passed
+      • turn 1 function_call missing_function_call — function call 'confirm_appointment' not seen (matched: none)
+      • turn 1 llm_response timeout — no matching 'llm_response' event arrived within 60000ms
+  ✗ bot.py appointment/hi_confirm #4 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Great to hear that, your appointment is confirmed for Thursday at 10 AM. Have a nice day!' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_confirm #5 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Great to hear from you! Your appointment with Dr. Rao on Thursday at 10 AM is confirmed. Have a nice day!' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_confirm #6
+      • turn 0 llm_response text_unmatched — text 'नमस्ते, आपका नाम क्या है? मैं सुबह 10 बजावille को ड्रोआंस से आपकी एप्रिमेशन की रिमिनिंग कर रहा हूँ। आपका अप्रिमेशन रविवार 10 बजावille है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_confirm #7 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Great, your appointment has been confirmed for Thursday at 10 AM. Have a nice day!' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_confirm #8 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Great to hear that, your appointment on Thursday at 10 AM is confirmed. Have a nice day!' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_confirm #9
+      • turn 0 llm_response text_unmatched — text 'नमस्ते, आपका नाम क्या है? आपको राया डॉक्टर सुबह 10 बजे की एप्रोक्टिन लगाने के लिए रोज़ादी निर्दिष्ट है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_confirm #10 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Great to hear that, your appointment on Thursday at 10 AM is confirmed. Have a nice day!' does not match '[ऀ-ॿ]'
+
+  0/10 passed  ·  4m 55s
+  logs: ./results/runs/rep10-v3-hi_confirm
+  results: ./results/runs/rep10-v3-hi_confirm/results.jsonl
+

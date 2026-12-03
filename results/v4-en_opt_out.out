@@ -1,0 +1,29 @@
+2026-12-03 09:54:51.612 | INFO     | pipecat:<module>:54 - ᓚᘏᗢ Pipecat 1.17.1.dev255 (Python 3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]) ᓚᘏᗢ
+Scripted scenarios:
+  appointment/en_opt_out:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+
+Settings:
+  runs        -> 10 (1 eval x 10 attempts)
+  concurrency -> 1
+  recording   -> off
+
+  ✓ bot.py appointment/en_opt_out #1 (30915ms)
+  ✓ bot.py appointment/en_opt_out #2 (15004ms)
+  ✓ bot.py appointment/en_opt_out #3 (13134ms)
+  ✓ bot.py appointment/en_opt_out #4 (14715ms)
+  ✓ bot.py appointment/en_opt_out #5 (13108ms)
+  ✓ bot.py appointment/en_opt_out #6 (14430ms)
+  ✓ bot.py appointment/en_opt_out #7 (15672ms)
+  ✓ bot.py appointment/en_opt_out #8 (13928ms)
+  ✓ bot.py appointment/en_opt_out #9 (14589ms)
+  ✓ bot.py appointment/en_opt_out #10 (16465ms)
+
+  Pass rate:
+  bot.py  appointment/en_opt_out    10/10 (100%)  2m 44s
+
+  10/10 passed  ·  2m 45s
+  logs: ./results/runs/v4-en_opt_out
+  results: ./results/runs/v4-en_opt_out/results.jsonl
+

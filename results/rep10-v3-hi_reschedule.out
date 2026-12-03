@@ -1,0 +1,52 @@
+2026-12-03 01:41:40.126 | INFO     | pipecat:<module>:54 - ᓚᘏᗢ Pipecat 1.17.1.dev255 (Python 3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]) ᓚᘏᗢ
+Scripted scenarios:
+  appointment/hi_reschedule:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+
+Settings:
+  runs        -> 10 (1 eval x 10 attempts)
+  concurrency -> 1
+  recording   -> off
+
+  ✗ bot.py appointment/hi_reschedule #1 (35242ms)
+  ✗ bot.py appointment/hi_reschedule #2 1/2 turns (29176ms)
+  ✗ bot.py appointment/hi_reschedule #3 1/2 turns (24019ms)
+  ✗ bot.py appointment/hi_reschedule #4 (13681ms)
+  ✗ bot.py appointment/hi_reschedule #5 1/2 turns (23591ms)
+  ✗ bot.py appointment/hi_reschedule #6 1/2 turns (24204ms)
+  ✗ bot.py appointment/hi_reschedule #7 1/2 turns (26842ms)
+  ✗ bot.py appointment/hi_reschedule #8 (14480ms)
+  ✗ bot.py appointment/hi_reschedule #9 1/2 turns (24668ms)
+  ✗ bot.py appointment/hi_reschedule #10 1/2 turns (26607ms)
+
+  Pass rate:
+  bot.py  appointment/hi_reschedule       0/10 (0%)  4m 05s
+
+  Failures (10 of 10):
+
+  ✗ bot.py appointment/hi_reschedule #1
+      • turn 0 llm_response text_unmatched — text 'नमस्ते, आपका नाम क्या है? आपको राज डॉक्टर से रवाना करने के लिए रवाना करने के लिए रवाना करने के लिए रवाना करने के लिए रवाना करने के लिए रवाना करने के लिए रवाना करने के लिए रवाना करने के लिए रवाना करने ' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_reschedule #2 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Your appointment has been rescheduled for Monday at 10 AM with Dr. Rao. Is this day and time okay with you?' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_reschedule #3 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Your appointment has been rescheduled for Monday at 10 AM. Is this day and time okay with you?' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_reschedule #4
+      • turn 0 llm_response text_unmatched — text 'नमस्ते, मैं रायो डॉक्टर हूं, आपका यहाँ बीस तारीख की एप्रिमेशन 10 बजे है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_reschedule #5 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Your appointment has been rescheduled for Monday at 10 AM. Please confirm this change.' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_reschedule #6 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Your appointment has been rescheduled for Monday at 10 AM. Is this day and time okay for you?' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_reschedule #7 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Your appointment has been rescheduled for Monday at 10 AM. Is this day and time okay for you?' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_reschedule #8
+      • turn 0 llm_response text_unmatched — text 'नमस्ते, मैं Asha हूं, Sunrise Clinic से। आपको रविवार 10 बजे डॉ. रायस से एपिनटम था, कैसे?' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_reschedule #9 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Your appointment has been rescheduled for Monday at 10 AM. Is there anything else I can assist you with?' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_reschedule #10 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Your appointment has been rescheduled for Monday at 10 AM. Would you like to confirm your attendance or do you need further assistance?' does not match '[ऀ-ॿ]'
+
+  0/10 passed  ·  4m 05s
+  logs: ./results/runs/rep10-v3-hi_reschedule
+  results: ./results/runs/rep10-v3-hi_reschedule/results.jsonl
+

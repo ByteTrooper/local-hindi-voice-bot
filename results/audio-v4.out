@@ -1,0 +1,38 @@
+2026-12-03 10:17:03.180 | INFO     | pipecat:<module>:54 - ᓚᘏᗢ Pipecat 1.17.1.dev255 (Python 3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]) ᓚᘏᗢ
+Scripted scenarios:
+  appointment_audio/en_confirm_audio:
+    user  -> modality: audio | speech: factory:factories.user_voice
+    judge -> modality: audio | transcription: whisper/small | eval: ollama/local
+  appointment_audio/hi_confirm_audio:
+    user  -> modality: audio | speech: factory:factories.user_voice
+    judge -> modality: audio | transcription: whisper/small | eval: ollama/local
+
+Settings:
+  runs        -> 10 (2 evals x 5 attempts)
+  concurrency -> 1
+  recording   -> on
+
+  ✓ bot.py appointment_audio/en_confirm_audio #1 (42380ms)
+  ✓ bot.py appointment_audio/hi_confirm_audio #1 (45073ms)
+  ✓ bot.py appointment_audio/en_confirm_audio #2 (45076ms)
+  ✓ bot.py appointment_audio/hi_confirm_audio #2 (56670ms)
+  ✓ bot.py appointment_audio/en_confirm_audio #3 (47179ms)
+  ✓ bot.py appointment_audio/hi_confirm_audio #3 (64742ms)
+  ✗ bot.py appointment_audio/en_confirm_audio #4 1/2 turns (98002ms)
+  ✓ bot.py appointment_audio/hi_confirm_audio #4 (120384ms)
+  ✓ bot.py appointment_audio/en_confirm_audio #5 (51197ms)
+  ✓ bot.py appointment_audio/hi_confirm_audio #5 (51953ms)
+
+  Pass rate:
+  bot.py  appointment_audio/en_confirm_audio       4/5 (80%)  9m 33s
+  bot.py  appointment_audio/hi_confirm_audio      5/5 (100%)  9m 43s
+
+  Failures (1 of 10):
+
+  ✗ bot.py appointment_audio/en_confirm_audio #4 1/2 turns passed
+      • turn 1 function_call missing_function_call — function call 'confirm_appointment' not seen (matched: none)
+
+  9/10 passed  ·  10m 26s
+  logs: ./results/runs/audio-v4
+  results: ./results/runs/audio-v4/results.jsonl
+

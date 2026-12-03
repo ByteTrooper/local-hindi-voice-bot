@@ -1,0 +1,40 @@
+      turn 0 → (observe)
+        ✓ tts_response — "Hello, this is Asha from Sunrise Clinic."
+      turn 1 → "Yes, I will be there."
+        ✓ function_call — confirm_appointment
+  ✓ ws://localhost:7900/ws appointment_audio/en_confirm_audio (40144ms)
+      turn 0 → (observe)
+        ✓ tts_response — "Hello, this is Asha from Sunrise Clinic."
+      turn 1 → "जी हाँ, मैं गुरुवार को आ जाऊँगा।"
+        ✓ function_call — confirm_appointment
+        ✗ tts_response — text 'Great to hear that, your appointment…
+  ✗ ws://localhost:7900/ws appointment_audio/hi_confirm_audio 1/2 turns (50249ms)
+
+  Failures (1 of 2):
+
+  ✗ ws://localhost:7900/ws appointment_audio/hi_confirm_audio 1/2 turns passed
+      • turn 1 tts_response text_unmatched — text 'Great to hear that, your appointment is confirmed for Thursday at 10 AM.' does not match '[ऀ-ॿ]'
+
+  1/2 passed, 1 failed  ·  1m 30s
+  logs: ./evals
+
+      turn 0 → (observe)
+        ✓ tts_response — "Hello, this is Asha from Sunrise Clinic."
+      turn 1 → "Yes, I will be there."
+        ✓ function_call — confirm_appointment
+  ✓ ws://localhost:7900/ws appointment_audio/en_confirm_audio (32114ms)
+      turn 0 → (observe)
+        ✓ tts_response — "Hello, this is Asha from Sunrise Clinic."
+      turn 1 → "जी हाँ, मैं गुरुवार को आ जाऊँगा।"
+        ✓ function_call — confirm_appointment
+        ✗ tts_response — text 'Great to hear that, Gurvār.' does no…
+  ✗ ws://localhost:7900/ws appointment_audio/hi_confirm_audio 1/2 turns (40795ms)
+
+  Failures (1 of 2):
+
+  ✗ ws://localhost:7900/ws appointment_audio/hi_confirm_audio 1/2 turns passed
+      • turn 1 tts_response text_unmatched — text 'Great to hear that, Gurvār.' does not match '[ऀ-ॿ]'
+
+  1/2 passed, 1 failed  ·  1m 13s
+  logs: ./evals
+

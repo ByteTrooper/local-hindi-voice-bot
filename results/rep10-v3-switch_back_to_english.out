@@ -1,0 +1,36 @@
+2026-12-03 01:49:47.255 | INFO     | pipecat:<module>:54 - ᓚᘏᗢ Pipecat 1.17.1.dev255 (Python 3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]) ᓚᘏᗢ
+Scripted scenarios:
+  appointment/switch_back_to_english:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+
+Settings:
+  runs        -> 10 (1 eval x 10 attempts)
+  concurrency -> 1
+  recording   -> off
+
+  ✓ bot.py appointment/switch_back_to_english #1 (31747ms)
+  ✗ bot.py appointment/switch_back_to_english #2 (13073ms)
+  ✓ bot.py appointment/switch_back_to_english #3 (23139ms)
+  ✓ bot.py appointment/switch_back_to_english #4 (20625ms)
+  ✓ bot.py appointment/switch_back_to_english #5 (24045ms)
+  ✓ bot.py appointment/switch_back_to_english #6 (22823ms)
+  ✓ bot.py appointment/switch_back_to_english #7 (24207ms)
+  ✓ bot.py appointment/switch_back_to_english #8 (24414ms)
+  ✗ bot.py appointment/switch_back_to_english #9 (13865ms)
+  ✓ bot.py appointment/switch_back_to_english #10 (29114ms)
+
+  Pass rate:
+  bot.py  appointment/switch_back_to_english      8/10 (80%)  3m 49s
+
+  Failures (2 of 10):
+
+  ✗ bot.py appointment/switch_back_to_english #2
+      • turn 0 llm_response text_unmatched — text 'नमस्ते, आपका नाम क्या है? आपको राया डॉक्टर सुबह 10 बजे की एप्रोक्शन है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/switch_back_to_english #9
+      • turn 0 llm_response text_unmatched — text 'नमस्ते, मैं Asha हूं, Sunrise Clinic से। आपको रविवार 10:00 बजावट डॉ. रायो से एपिनट करना है।' does not match '(?i)appointment'
+
+  8/10 passed  ·  3m 49s
+  logs: ./results/runs/rep10-v3-switch_back_to_english
+  results: ./results/runs/rep10-v3-switch_back_to_english/results.jsonl
+

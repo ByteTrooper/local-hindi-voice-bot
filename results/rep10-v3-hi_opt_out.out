@@ -1,0 +1,52 @@
+2026-12-03 01:45:48.197 | INFO     | pipecat:<module>:54 - ᓚᘏᗢ Pipecat 1.17.1.dev255 (Python 3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]) ᓚᘏᗢ
+Scripted scenarios:
+  appointment/hi_opt_out:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+
+Settings:
+  runs        -> 10 (1 eval x 10 attempts)
+  concurrency -> 1
+  recording   -> off
+
+  ✗ bot.py appointment/hi_opt_out #1 1/2 turns (32460ms)
+  ✗ bot.py appointment/hi_opt_out #2 1/2 turns (23914ms)
+  ✗ bot.py appointment/hi_opt_out #3 1/2 turns (23215ms)
+  ✗ bot.py appointment/hi_opt_out #4 1/2 turns (23020ms)
+  ✗ bot.py appointment/hi_opt_out #5 1/2 turns (21847ms)
+  ✗ bot.py appointment/hi_opt_out #6 1/2 turns (23550ms)
+  ✗ bot.py appointment/hi_opt_out #7 (20025ms)
+  ✗ bot.py appointment/hi_opt_out #8 (21539ms)
+  ✗ bot.py appointment/hi_opt_out #9 (18406ms)
+  ✗ bot.py appointment/hi_opt_out #10 (25497ms)
+
+  Pass rate:
+  bot.py  appointment/hi_opt_out       0/10 (0%)  3m 56s
+
+  Failures (10 of 10):
+
+  ✗ bot.py appointment/hi_opt_out #1 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text "Alright, you won't receive any more reminder calls. Have a great day!" does not match '[\\u0900-\\u097F]'
+  ✗ bot.py appointment/hi_opt_out #2 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text "Alright, you won't receive any more reminder calls. Have a great day!" does not match '[\\u0900-\\u097F]'
+  ✗ bot.py appointment/hi_opt_out #3 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text "Alright, you won't receive any more reminders. Have a great day!" does not match '[\\u0900-\\u097F]'
+  ✗ bot.py appointment/hi_opt_out #4 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text "Alright, you won't receive any more reminder calls. Have a great day!" does not match '[\\u0900-\\u097F]'
+  ✗ bot.py appointment/hi_opt_out #5 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text "Alright, you won't receive any more reminder calls. Have a great day!" does not match '[\\u0900-\\u097F]'
+  ✗ bot.py appointment/hi_opt_out #6 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text "Alright, you won't receive any more reminder calls. Have a good day!" does not match '[\\u0900-\\u097F]'
+  ✗ bot.py appointment/hi_opt_out #7
+      • turn 0 llm_response text_unmatched — text 'नमस्ते, आपका नाम क्या है? मैं आपको राहू संजय ड्रॉर की एपिसाइड की जानकारी देने के लिए जुड़ा हूँ। आपका यह एपिसाइड बताएंगे?' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_opt_out #8
+      • turn 0 llm_response text_unmatched — text 'नमस्ते, आपका नाम क्या है? जैसा कि आपने अपने पिछले विकसित कहा था, आपको राओ से चुनौती का अवधि 10 बजे की जानकारी दी गई थी। क्या आप आपको चुनौती करने के लिए अनुमति देंगे?' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_opt_out #9
+      • turn 0 llm_response text_unmatched — text 'नमस्ते, आपका नाम क्या है? आपके आयोजन की डेटा याद रखा जा रहा है, राओर डॉक्टर से रविवार 10:00 बजे की डेटा आप निश्चित रखें।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_opt_out #10
+      • turn 0 llm_response text_unmatched — text 'नमस्ते, आपका नाम क्या है? मैं आपकी अगली वेळामें पास करने के लिए संकेत देने के लिए आपकी मदद करना चाहता हूं। आपकी अगली वेळामें संकेत देने के लिए दिया गया दिन रविवार है। 10 बजावille' does not match '(?i)appointment'
+
+  0/10 passed  ·  3m 56s
+  logs: ./results/runs/rep10-v3-hi_opt_out
+  results: ./results/runs/rep10-v3-hi_opt_out/results.jsonl
+

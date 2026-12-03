@@ -1,0 +1,27 @@
+2026-12-03 01:53:58.609 | INFO     | pipecat:<module>:54 - ᓚᘏᗢ Pipecat 1.17.1.dev255 (Python 3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]) ᓚᘏᗢ
+Scripted scenarios:
+  negative_control/wrong_tool_expected:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+  negative_control/english_reply_expected_in_hindi:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+
+Settings:
+  runs        -> 2
+  concurrency -> 1
+  recording   -> off
+
+  ✗ bot.py negative_control/wrong_tool_expected 1/2 turns (77568ms)
+  ✗ bot.py negative_control/english_reply_expected_in_hindi 0/1 turns (9423ms)
+
+  Failures (2 of 2):
+
+  ✗ bot.py negative_control/wrong_tool_expected 1/2 turns passed
+      • turn 1 function_call missing_function_call — function call 'reschedule_appointment' not seen (matched: none)
+  ✗ bot.py negative_control/english_reply_expected_in_hindi 0/1 turns passed
+      • turn 0 llm_response text_unmatched — text 'Hello, this is Asha from Sunrise Clinic. I have a reminder for you. Your appointment with Dr. Rao is scheduled for Thursday at 10 AM. Is that correct?' does not match '[ऀ-ॿ]'
+
+  0/2 passed, 2 failed  ·  1m 27s
+  logs: ./results/runs/negative
+

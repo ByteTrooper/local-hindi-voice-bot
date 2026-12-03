@@ -1,0 +1,29 @@
+2026-12-03 09:46:53.755 | INFO     | pipecat:<module>:54 - ᓚᘏᗢ Pipecat 1.17.1.dev255 (Python 3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]) ᓚᘏᗢ
+Scripted scenarios:
+  appointment/en_confirm:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+
+Settings:
+  runs        -> 10 (1 eval x 10 attempts)
+  concurrency -> 1
+  recording   -> off
+
+  ✓ bot.py appointment/en_confirm #1 (36225ms)
+  ✓ bot.py appointment/en_confirm #2 (18627ms)
+  ✓ bot.py appointment/en_confirm #3 (22253ms)
+  ✓ bot.py appointment/en_confirm #4 (24510ms)
+  ✓ bot.py appointment/en_confirm #5 (36423ms)
+  ✓ bot.py appointment/en_confirm #6 (43970ms)
+  ✓ bot.py appointment/en_confirm #7 (20284ms)
+  ✓ bot.py appointment/en_confirm #8 (16240ms)
+  ✓ bot.py appointment/en_confirm #9 (15991ms)
+  ✓ bot.py appointment/en_confirm #10 (24101ms)
+
+  Pass rate:
+  bot.py  appointment/en_confirm    10/10 (100%)  4m 21s
+
+  10/10 passed  ·  4m 22s
+  logs: ./results/runs/v4-en_confirm
+  results: ./results/runs/v4-en_confirm/results.jsonl
+

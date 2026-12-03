@@ -1,0 +1,170 @@
+2026-12-03 00:36:24.087 | INFO     | pipecat:<module>:54 - ᓚᘏᗢ Pipecat 1.17.1.dev255 (Python 3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]) ᓚᘏᗢ
+Scripted scenarios:
+  appointment/en_confirm:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+  appointment/en_reschedule:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+  appointment/en_opt_out:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+  appointment/hi_confirm:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+  appointment/hi_reschedule:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+  appointment/hi_opt_out:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+  appointment/switch_to_hindi:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+  appointment/switch_back_to_english:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+
+Settings:
+  runs        -> 80 (8 evals x 10 attempts)
+  concurrency -> 1
+  recording   -> off
+
+  ✓ bot.py appointment/en_confirm #1 (33134ms)
+  ✓ bot.py appointment/en_reschedule #1 (26439ms)
+  ✓ bot.py appointment/en_opt_out #1 (13738ms)
+  ✗ bot.py appointment/hi_confirm #1 1/2 turns (33036ms)
+  ✗ bot.py appointment/hi_reschedule #1 1/2 turns (25837ms)
+  ✓ bot.py appointment/hi_opt_out #1 (14963ms)
+  ✓ bot.py appointment/switch_to_hindi #1 (22883ms)
+  ✓ bot.py appointment/switch_back_to_english #1 (26687ms)
+  ✓ bot.py appointment/en_confirm #2 (25739ms)
+  ✓ bot.py appointment/en_reschedule #2 (35194ms)
+  ✓ bot.py appointment/en_opt_out #2 (14538ms)
+  ✗ bot.py appointment/hi_confirm #2 1/2 turns (32893ms)
+  ✗ bot.py appointment/hi_reschedule #2 1/2 turns (25229ms)
+  ✓ bot.py appointment/hi_opt_out #2 (14603ms)
+  ✓ bot.py appointment/switch_to_hindi #2 (24682ms)
+  ✓ bot.py appointment/switch_back_to_english #2 (25988ms)
+  ✓ bot.py appointment/en_confirm #3 (30392ms)
+  ✓ bot.py appointment/en_reschedule #3 (22992ms)
+  ✓ bot.py appointment/en_opt_out #3 (14065ms)
+  ✗ bot.py appointment/hi_confirm #3 1/2 turns (27261ms)
+  ✗ bot.py appointment/hi_reschedule #3 1/2 turns (24773ms)
+  ✓ bot.py appointment/hi_opt_out #3 (15187ms)
+  ✓ bot.py appointment/switch_to_hindi #3 (28021ms)
+  ✓ bot.py appointment/switch_back_to_english #3 (23790ms)
+  ✓ bot.py appointment/en_confirm #4 (29797ms)
+  ✓ bot.py appointment/en_reschedule #4 (23519ms)
+  ✓ bot.py appointment/en_opt_out #4 (13665ms)
+  ✗ bot.py appointment/hi_confirm #4 1/2 turns (23639ms)
+  ✗ bot.py appointment/hi_reschedule #4 1/2 turns (25228ms)
+  ✓ bot.py appointment/hi_opt_out #4 (15163ms)
+  ✓ bot.py appointment/switch_to_hindi #4 (28386ms)
+  ✓ bot.py appointment/switch_back_to_english #4 (27047ms)
+  ✓ bot.py appointment/en_confirm #5 (25477ms)
+  ✓ bot.py appointment/en_reschedule #5 (23765ms)
+  ✓ bot.py appointment/en_opt_out #5 (15138ms)
+  ✗ bot.py appointment/hi_confirm #5 1/2 turns (30074ms)
+  ✗ bot.py appointment/hi_reschedule #5 1/2 turns (26744ms)
+  ✓ bot.py appointment/hi_opt_out #5 (13814ms)
+  ✓ bot.py appointment/switch_to_hindi #5 (19115ms)
+  ✓ bot.py appointment/switch_back_to_english #5 (27355ms)
+  ✓ bot.py appointment/en_confirm #6 (26005ms)
+  ✓ bot.py appointment/en_reschedule #6 (23857ms)
+  ✓ bot.py appointment/en_opt_out #6 (13115ms)
+  ✗ bot.py appointment/hi_confirm #6 1/2 turns (24151ms)
+  ✗ bot.py appointment/hi_reschedule #6 1/2 turns (26292ms)
+  ✓ bot.py appointment/hi_opt_out #6 (17351ms)
+  ✓ bot.py appointment/switch_to_hindi #6 (28846ms)
+  ✓ bot.py appointment/switch_back_to_english #6 (60023ms)
+  ✓ bot.py appointment/en_confirm #7 (43437ms)
+  ✓ bot.py appointment/en_reschedule #7 (31070ms)
+  ✓ bot.py appointment/en_opt_out #7 (18884ms)
+  ✗ bot.py appointment/hi_confirm #7 1/2 turns (31192ms)
+  ✗ bot.py appointment/hi_reschedule #7 1/2 turns (39464ms)
+  ✓ bot.py appointment/hi_opt_out #7 (20156ms)
+  ✓ bot.py appointment/switch_to_hindi #7 (53594ms)
+  ✓ bot.py appointment/switch_back_to_english #7 (55544ms)
+  ✓ bot.py appointment/en_confirm #8 (38704ms)
+  ✓ bot.py appointment/en_reschedule #8 (31880ms)
+  ✓ bot.py appointment/en_opt_out #8 (25863ms)
+  ✗ bot.py appointment/hi_confirm #8 1/2 turns (32061ms)
+  ✗ bot.py appointment/hi_reschedule #8 1/2 turns (23985ms)
+  ✓ bot.py appointment/hi_opt_out #8 (14771ms)
+  ✓ bot.py appointment/switch_to_hindi #8 (22696ms)
+  ✓ bot.py appointment/switch_back_to_english #8 (25533ms)
+  ✓ bot.py appointment/en_confirm #9 (27861ms)
+  ✓ bot.py appointment/en_reschedule #9 (25031ms)
+  ✓ bot.py appointment/en_opt_out #9 (13099ms)
+  ✗ bot.py appointment/hi_confirm #9 1/2 turns (26244ms)
+  ✗ bot.py appointment/hi_reschedule #9 1/2 turns (27121ms)
+  ✓ bot.py appointment/hi_opt_out #9 (13569ms)
+  ✓ bot.py appointment/switch_to_hindi #9 (26188ms)
+  ✓ bot.py appointment/switch_back_to_english #9 (28135ms)
+  ✓ bot.py appointment/en_confirm #10 (27983ms)
+  ✓ bot.py appointment/en_reschedule #10 (25377ms)
+  ✓ bot.py appointment/en_opt_out #10 (12389ms)
+  ✗ bot.py appointment/hi_confirm #10 1/2 turns (26218ms)
+  ✗ bot.py appointment/hi_reschedule #10 1/2 turns (24803ms)
+  ✓ bot.py appointment/hi_opt_out #10 (13844ms)
+  ✓ bot.py appointment/switch_to_hindi #10 (22116ms)
+  ✓ bot.py appointment/switch_back_to_english #10 (27303ms)
+
+  Pass rate:
+  bot.py  appointment/en_confirm                10/10 (100%)  31m 57s
+  bot.py  appointment/en_reschedule             10/10 (100%)  31m 49s
+  bot.py  appointment/en_opt_out                10/10 (100%)  31m 35s
+  bot.py  appointment/hi_confirm                   0/10 (0%)  31m 47s
+  bot.py  appointment/hi_reschedule                0/10 (0%)  31m 39s
+  bot.py  appointment/hi_opt_out                10/10 (100%)  31m 27s
+  bot.py  appointment/switch_to_hindi           10/10 (100%)  31m 34s
+  bot.py  appointment/switch_back_to_english    10/10 (100%)  31m 39s
+
+  Failures (20 of 80):
+
+  ✗ bot.py appointment/hi_confirm #1 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Great to hear that! Your appointment with Dr. Rao on Thursday at 10 AM is confirmed. Have a nice day!' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_reschedule #1 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Your appointment has been rescheduled for Monday at 10 AM. Is this day and time okay with you?' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_confirm #2 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Great to hear that! Your appointment with Dr. Rao on Thursday at 10 AM is confirmed. Have a nice day!' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_reschedule #2 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Your appointment has been rescheduled for Monday at 10 AM. Is this okay with you?' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_confirm #3 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Great, your appointment on Thursday at 10 AM has been confirmed. Have a nice day!' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_reschedule #3 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Your appointment has been rescheduled to Monday at 10 AM. Please confirm your attendance now.' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_confirm #4 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Great to hear that, your appointment is confirmed for Thursday at 10 AM. Have a nice day!' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_reschedule #4 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Your appointment has been rescheduled for Monday at 10 AM. Please confirm your attendance.' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_confirm #5 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Great to hear that! Your appointment with Dr. Rao on Thursday at 10 AM is confirmed. Have a nice day!' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_reschedule #5 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Your appointment has been rescheduled for Monday at 10 AM. Is this day and time okay with you?' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_confirm #6 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Great, your appointment is confirmed for Thursday at 10 AM. Have a nice day!' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_reschedule #6 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Your appointment has been rescheduled for Monday at 10 AM. Is this day and time okay with you?' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_confirm #7 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Great, your appointment is confirmed for Thursday at 10 AM. Have a nice day!' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_reschedule #7 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Your appointment has been rescheduled to Monday at 10 AM. Is that okay?' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_confirm #8 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Great to hear that! Your appointment on Thursday at 10 AM is confirmed. Have a nice day!' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_reschedule #8 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Your appointment has been rescheduled for Monday at 10 AM. Is that okay?' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_confirm #9 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Great to hear that, your appointment is confirmed for Thursday at 10 AM. Have a nice day!' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_reschedule #9 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Your appointment has been rescheduled to Monday at 10 AM. Is this day and time okay with you?' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_confirm #10 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Great, your appointment with Dr. Rao on Thursday at 10 AM is confirmed. Have a nice day!' does not match '[ऀ-ॿ]'
+  ✗ bot.py appointment/hi_reschedule #10 1/2 turns passed
+      • turn 1 llm_response text_unmatched — text 'Your appointment has been rescheduled to Monday at 10 AM. Is this day and time okay for you?' does not match '[ऀ-ॿ]'
+
+  60/80 passed  ·  34m 31s
+  logs: ./results/runs/rep10
+  results: ./results/runs/rep10/results.jsonl
+

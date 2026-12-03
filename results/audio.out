@@ -1,0 +1,25 @@
+2026-12-03 01:55:31.557 | INFO     | pipecat:<module>:54 - ᓚᘏᗢ Pipecat 1.17.1.dev255 (Python 3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]) ᓚᘏᗢ
+Scripted scenarios:
+  appointment_audio/en_confirm_audio:
+    user  -> modality: audio | speech: factory:factories.user_voice
+    judge -> modality: audio | transcription: whisper/small | eval: ollama/local
+  appointment_audio/hi_confirm_audio:
+    user  -> modality: audio | speech: factory:factories.user_voice
+    judge -> modality: audio | transcription: whisper/small | eval: ollama/local
+
+Settings:
+  runs        -> 2
+  concurrency -> 1
+  recording   -> on
+
+  ✗ bot.py appointment_audio/en_confirm_audio error: harness worker exited 1 (see bot.py__appointment_audio__en_confirm_audio.harness.log)
+  ✗ bot.py appointment_audio/hi_confirm_audio error: harness worker exited 1 (see bot.py__appointment_audio__hi_confirm_audio.harness.log)
+
+  Failures (2 of 2):
+
+  ✗ bot.py appointment_audio/en_confirm_audio — error: harness worker exited 1 (see bot.py__appointment_audio__en_confirm_audio.harness.log)
+  ✗ bot.py appointment_audio/hi_confirm_audio — error: harness worker exited 1 (see bot.py__appointment_audio__hi_confirm_audio.harness.log)
+
+  0/2 passed, 2 failed  ·  57.7s
+  logs: ./results/runs/audio
+

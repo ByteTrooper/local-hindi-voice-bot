@@ -1,0 +1,284 @@
+2026-12-03 01:11:13.912 | INFO     | pipecat:<module>:54 - ᓚᘏᗢ Pipecat 1.17.1.dev255 (Python 3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]) ᓚᘏᗢ
+Scripted scenarios:
+  appointment/en_confirm:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+  appointment/en_reschedule:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+  appointment/en_opt_out:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+  appointment/hi_confirm:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+  appointment/hi_reschedule:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+  appointment/hi_opt_out:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+  appointment/switch_to_hindi:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+  appointment/switch_back_to_english:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+
+Settings:
+  runs        -> 80 (8 evals x 10 attempts)
+  concurrency -> 1
+  recording   -> off
+
+  ✗ bot.py appointment/en_confirm #1 (33288ms)
+  ✗ bot.py appointment/en_reschedule #1 (25069ms)
+  ✗ bot.py appointment/en_opt_out #1 (12193ms)
+  ✗ bot.py appointment/hi_confirm #1 (15723ms)
+  ✗ bot.py appointment/hi_reschedule #1 (12193ms)
+  ✗ bot.py appointment/hi_opt_out #1 (20753ms)
+  ✗ bot.py appointment/switch_to_hindi #1 (15576ms)
+  ✗ bot.py appointment/switch_back_to_english #1 (15332ms)
+  ✗ bot.py appointment/en_confirm #2 (14795ms)
+  ✗ bot.py appointment/en_reschedule #2 (15582ms)
+  ✗ bot.py appointment/en_opt_out #2 (17886ms)
+  ✗ bot.py appointment/hi_confirm #2 (16803ms)
+  ✗ bot.py appointment/hi_reschedule #2 (21714ms)
+  ✗ bot.py appointment/hi_opt_out #2 (10538ms)
+  ✗ bot.py appointment/switch_to_hindi #2 (20562ms)
+  ✗ bot.py appointment/switch_back_to_english #2 (17616ms)
+  ✗ bot.py appointment/en_confirm #3 (16325ms)
+  ✗ bot.py appointment/en_reschedule #3 (14135ms)
+  ✗ bot.py appointment/en_opt_out #3 (19431ms)
+  ✗ bot.py appointment/hi_confirm #3 (18986ms)
+  ✗ bot.py appointment/hi_reschedule #3 (35920ms)
+  ✗ bot.py appointment/hi_opt_out #3 (15902ms)
+  ✗ bot.py appointment/switch_to_hindi #3 (27572ms)
+  ✗ bot.py appointment/switch_back_to_english #3 (15290ms)
+  ✗ bot.py appointment/en_confirm #4 (19477ms)
+  ✗ bot.py appointment/en_reschedule #4 (17710ms)
+  ✗ bot.py appointment/en_opt_out #4 (15229ms)
+  ✗ bot.py appointment/hi_confirm #4 (20293ms)
+  ✗ bot.py appointment/hi_reschedule #4 (19584ms)
+  ✓ bot.py appointment/hi_opt_out #4 (22786ms)
+  ✗ bot.py appointment/switch_to_hindi #4 (16771ms)
+  ✗ bot.py appointment/switch_back_to_english #4 (14563ms)
+  ✗ bot.py appointment/en_confirm #5 (14339ms)
+  ✗ bot.py appointment/en_reschedule #5 (16452ms)
+  ✗ bot.py appointment/en_opt_out #5 (26167ms)
+  ✓ bot.py appointment/hi_confirm #5 (20564ms)
+  ✗ bot.py appointment/hi_reschedule #5 (21592ms)
+  ✗ bot.py appointment/hi_opt_out #5 (13891ms)
+  ✗ bot.py appointment/switch_to_hindi #5 (16654ms)
+  ✗ bot.py appointment/switch_back_to_english #5 (20732ms)
+  ✗ bot.py appointment/en_confirm #6 (26165ms)
+  ✗ bot.py appointment/en_reschedule #6 (20012ms)
+  ✗ bot.py appointment/en_opt_out #6 (15408ms)
+  ✗ bot.py appointment/hi_confirm #6 (18199ms)
+  ✗ bot.py appointment/hi_reschedule #6 (17761ms)
+  ✗ bot.py appointment/hi_opt_out #6 (16002ms)
+  ✗ bot.py appointment/switch_to_hindi #6 (18058ms)
+  ✗ bot.py appointment/switch_back_to_english #6 (15404ms)
+  ✗ bot.py appointment/en_confirm #7 (21014ms)
+  ✗ bot.py appointment/en_reschedule #7 (24163ms)
+  ✗ bot.py appointment/en_opt_out #7 (20716ms)
+  ✗ bot.py appointment/hi_confirm #7 (15353ms)
+  ✗ bot.py appointment/hi_reschedule #7 (15856ms)
+  ✗ bot.py appointment/hi_opt_out #7 (17568ms)
+  ✗ bot.py appointment/switch_to_hindi #7 (19506ms)
+  ✗ bot.py appointment/switch_back_to_english #7 (16574ms)
+  ✗ bot.py appointment/en_confirm #8 (13756ms)
+  ✗ bot.py appointment/en_reschedule #8 (16595ms)
+  ✗ bot.py appointment/en_opt_out #8 (18928ms)
+  ✗ bot.py appointment/hi_confirm #8 (15028ms)
+  ✗ bot.py appointment/hi_reschedule #8 (13616ms)
+  ✗ bot.py appointment/hi_opt_out #8 (16556ms)
+  ✗ bot.py appointment/switch_to_hindi #8 (15065ms)
+  ✗ bot.py appointment/switch_back_to_english #8 (15792ms)
+  ✗ bot.py appointment/en_confirm #9 (16635ms)
+  ✗ bot.py appointment/en_reschedule #9 (23283ms)
+  ✗ bot.py appointment/en_opt_out #9 (18328ms)
+  ✗ bot.py appointment/hi_confirm #9 (15412ms)
+  ✗ bot.py appointment/hi_reschedule #9 (24147ms)
+  ✗ bot.py appointment/hi_opt_out #9 (29773ms)
+  ✗ bot.py appointment/switch_to_hindi #9 (11909ms)
+  ✗ bot.py appointment/switch_back_to_english #9 (22169ms)
+  ✗ bot.py appointment/en_confirm #10 (14120ms)
+  ✗ bot.py appointment/en_reschedule #10 (22035ms)
+  ✗ bot.py appointment/en_opt_out #10 (18423ms)
+  ✗ bot.py appointment/hi_confirm #10 (16122ms)
+  ✓ bot.py appointment/hi_reschedule #10 (27550ms)
+  ✗ bot.py appointment/hi_opt_out #10 (21735ms)
+  ✗ bot.py appointment/switch_to_hindi #10 (17264ms)
+  ✗ bot.py appointment/switch_back_to_english #10 (20892ms)
+
+  Pass rate:
+  bot.py  appointment/en_confirm                   0/10 (0%)  22m 44s
+  bot.py  appointment/en_reschedule                0/10 (0%)  22m 32s
+  bot.py  appointment/en_opt_out                   0/10 (0%)  22m 26s
+  bot.py  appointment/hi_confirm                  1/10 (10%)  22m 30s
+  bot.py  appointment/hi_reschedule               1/10 (10%)  22m 42s
+  bot.py  appointment/hi_opt_out                  1/10 (10%)  22m 51s
+  bot.py  appointment/switch_to_hindi              0/10 (0%)  22m 48s
+  bot.py  appointment/switch_back_to_english       0/10 (0%)  22m 53s
+
+  Failures (77 of 80):
+
+  ✗ bot.py appointment/en_confirm #1
+      • turn 0 llm_response text_unmatched — text 'हello, आपका नाम क्या है? रायो डॉक्टर से चुनौती दिन 10 बजे का अच्छा अच्छा अच्छा अच्छा अच्छा अच्छा अच्छा अच्छा अच्छा अच्छा अच्छा अच्छा अच्छा अच्छा अच्छा अच्छा अच्छा अच्छा अच्छा अच्छा अच्छा अच्छा अच्छा अ' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_reschedule #1
+      • turn 0 llm_response text_unmatched — text 'हेलो, मैं आपकी सेन्ट्रू स्कील्चेक की रिमिनिंग फ़ोन टेलीफ़ोन कर रही हूँ। आपकी रिमिनिंग फ़ोन के लिए ये नोट हैं। चूंकि आपकी अगली तकनीकी दिन 10 बजे ड्र. राओ से है, तो आपको यह नोट देना चाहिए।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_opt_out #1
+      • turn 0 llm_response text_unmatched — text 'हे दोस्त, 10 बजे सुबह डॉक्टर राओ से अपना अच्छा वर्तमान हैं।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_confirm #1
+      • turn 0 llm_response text_unmatched — text 'हालांकि, मैं तुम्हाँ को संकेत दे रहा हूं, तुम 10 बजे चुनौती हालду ड्र. रायों से मेकेनेट करने के लिए आये।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_reschedule #1
+      • turn 0 llm_response text_unmatched — text 'हello, आज रात 10 बजे से आपको डॉ. रायों से परीक्षण की जरूरत है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_opt_out #1
+      • turn 0 llm_response text_unmatched — text 'हालाँकि, मैं आपको सुबह 10 बजावille की जानकारी देने के लिए फोन कर रहा हूं। डॉक्टर राओ की जानकारी देने के लिए आपकी एप्रीटनीशन की तारीख और समय 10 बजावille है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/switch_to_hindi #1
+      • turn 0 llm_response text_unmatched — text 'हाई, मैं आपका नाम क्या है? दूसरा निर्देशिका रायो और 10 बजे की एपिसोडियो का रिमिनर कर रही हूं।' does not match '(?i)appointment'
+  ✗ bot.py appointment/switch_back_to_english #1
+      • turn 0 llm_response text_unmatched — text 'हे दोस्त, मैं आपकी सुबह 10 बजावट से डॉ. राओंसाईंस से परीक्षण करने की रिमिनर को जाना चाहती हूं।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_confirm #2
+      • turn 0 llm_response text_unmatched — text 'हालांकि, मैं आपको सुबह 10 बजावille के लिए डॉक्टर राओंसे की डेटा रिमिनिंग कर रहा हूं।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_reschedule #2
+      • turn 0 llm_response text_unmatched — text 'हालांकि, मैं आपकी डॉक्टर राओ की बीमारी के लिए सुबह 10 बजाई दिए गए अच्छादन को रिमिनर कर रहा हूं।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_opt_out #2
+      • turn 0 llm_response text_unmatched — text 'हालाँकि, मैं तुम्हाँ को सुनिल केंड्रिक्स की एपिसायंट रिमिरेज करने के लिए फोन करूँगा। रायो सेंडिंग की एपिसायंट रात 10 बजे है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_confirm #2
+      • turn 0 llm_response text_unmatched — text 'हेलो, मैं आपकी सेन्ट्रूस चेली से फोन कर रही हूं। आपका बीचना चुनौती 10 बजे डॉ. रायों से है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_reschedule #2
+      • turn 0 llm_response text_unmatched — text 'हालाँकि, मैं आपको सुबह 10:00 बजावille की आपस्टॉन की जानकारी रिमिनर कर रहा हूं। डॉक्टर राओं की आपस्टॉन की जानकारी के बारे में आपको यह जानकारी दी जा रहा है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_opt_out #2
+      • turn 0 llm_response text_unmatched — text 'हालाँकि, आपको चुनौती देना चाहिए।' does not match '(?i)appointment'
+  ✗ bot.py appointment/switch_to_hindi #2
+      • turn 0 llm_response text_unmatched — text 'हालाँकि, मैं आपको यह निरीक्षण करने के लिए फोन किया रहा हूँ। रायो डॉक्टर की घटना की तुमने बताई थी, तुमने 10 बजे रविवार को किया रहा है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/switch_back_to_english #2
+      • turn 0 llm_response text_unmatched — text 'हello, आपका नाम क्या है? जूनियर कैंसिलेज में आपकी एप्रिमिट की रिमिमेशन कर रही हूं। रौआ की डॉक्टर की एप्रिमिट 10 बजे रहेगी।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_confirm #3
+      • turn 0 llm_response text_unmatched — text 'हालांकि आप संपल को बताएँ चाहते हैं। चुनौती से रोज़ 10 बजे डॉ. राओ से परीक्षण करने की जरूरत है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_reschedule #3
+      • turn 0 llm_response text_unmatched — text 'हालांकि, मैं आपको सुबह 10 बजावille के लिए डॉ. रायस से अवधि को रिमिनर कर रहा हूं।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_opt_out #3
+      • turn 0 llm_response text_unmatched — text 'हालांकि, मैं आपको सुबह 10 बजावille डॉक्टर राओसे के लिए अच्छी तरह से अंतर्निहित करने के लिए आपको रिमिनर कर रहा हूं।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_confirm #3
+      • turn 0 llm_response text_unmatched — text 'हालांकि, मैं आपको सुबह 10 बजावille डॉक्टर राओसे के साथ अगली दिवस की योजना को रिमिनर करने के लिए दूसरी बार बुलाने के लिए अनुरोध कर रहा हूं।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_reschedule #3
+      • turn 0 llm_response text_unmatched — text 'हालाँकि, मैं आपको सुबह 10:00 वाइट डॉ. राओ से अच्छा अच्छा व्यवहार करने के लिए रिमिनर कर रहा हूं।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_opt_out #3
+      • turn 0 llm_response text_unmatched — text 'हालांकि, मैं आपकी डॉक्टर राओ सहित सुबह 10 बजे की अच्छी तरह से सहित करने के लिए आपकी अनुरोध कर रहा हूं।' does not match '(?i)appointment'
+  ✗ bot.py appointment/switch_to_hindi #3
+      • turn 0 llm_response text_unmatched — text 'हello, आपका नाम क्या है? रायो डॉक्टर से चुनौती होने के लिए रवाना करने के लिए तुम्हारे बीच एप्रिमेशन कर रहा हूँ। रवाना करने के लिए रवाना करने के लिए रवाना करने के लिए रवाना करने के लिए रवाना करने के लि' does not match '(?i)appointment'
+  ✗ bot.py appointment/switch_back_to_english #3
+      • turn 0 llm_response text_unmatched — text 'हालाँकी, मैं आपकी सुबह 10 बजावट से डॉ. राओंसन से अच्छा समय निकालने के लिए रिमिनर कर रहा हूँ।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_confirm #4
+      • turn 0 llm_response text_unmatched — text 'हालांकि, मैं आपकी सलाह देने के लिए आह्वान करने के लिए आছु। आपके थुसेरी रविवार 10:00 बजावट से डॉ. राओ से परीक्षण करने की आपने अग्रंधान की थी।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_reschedule #4
+      • turn 0 llm_response text_unmatched — text 'हाई, मैं आपको सुजिंज़ केलिंक की सलाहकार हूँ। आपका बीचना चुनौती 10 बजे डॉ. रायों से है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_opt_out #4
+      • turn 0 llm_response text_unmatched — text 'हालांकि, मैं आपको संकेत दे रहा हूं कि चौबीस बजे डॉ. रायों से एप्पिनटम लेने की जरूरत है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_confirm #4
+      • turn 0 llm_response text_unmatched — text 'हालाँकि, आपको यह जानकारी भी मिल सकती है कि दोस्तों, आपकी सुबह 10 बजावी दूसरी व्यापकीय चर्चा के लिए राओ से आने की आपतत्व आमंत्रित है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_reschedule #4
+      • turn 0 llm_response text_unmatched — text 'हालांकि, मैं आपकी सलाहदार श्री राओ से चर्चा के बारे में निर्देश देने के लिए फोन करना चाहता हूं। चर्चा का दिन और समय राइन राइन अम्यूं है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/switch_to_hindi #4
+      • turn 0 llm_response text_unmatched — text 'हेलो, मैं आपकी सेन्ट्रूस चेलेज से फोन कर रही हूं। आपका बीमारी द रायॉ डॉक्टर के 10 बजे चुनौती है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/switch_back_to_english #4
+      • turn 0 llm_response text_unmatched — text 'हेलो, मैं आपका नाम है? आपको रायो डॉक्टर से रवाना करने के लिए वenerable 10 बजे रवाना होना चाहिए।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_confirm #5
+      • turn 0 llm_response text_unmatched — text 'हालांकि, मैं आपको सुबह 10 बजावille को ड्र. राओसँसे की एपिसोड रिमिनर कर रहा हूं।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_reschedule #5
+      • turn 0 llm_response text_unmatched — text 'हालांकि, मैं तुम्हाँ को एक परीक्षण के लिए एक 10 बज की अच्छी बजट के साथ संपर्क करने के लिए रिमिनर कर रहा हूं।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_opt_out #5
+      • turn 0 llm_response text_unmatched — text 'हाई, आप कैसे हैं? मैं आपको यह जानकारी दे रही हूं कि आपके नाम से आज रवाना करने के लिए एक अच्छा दिन के लिए रोज़ाद की जानकारी देने के लिए आपको संकेत दे रही हूं। रवाना करने के लिए आपके दिन रोज़ाद रवाना कर' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_reschedule #5
+      • turn 0 llm_response text_unmatched — text 'हालांकि, मैं आपकी सलाह देने के लिए तुम्हारे नाम का अवधारणा कर रहा हूँ। आपको रायो ड्रेज़्रा के लिए रवाना करने के लिए रवाना करने की जरूरत है, जो वीड़ा 10 बजावल।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_opt_out #5
+      • turn 0 llm_response text_unmatched — text 'हाला तुम्हाँ किनारे हैं? डॉक्टर राओ की यह सप्ताह की 10 बजांवाँ बजट में आएंगे।' does not match '(?i)appointment'
+  ✗ bot.py appointment/switch_to_hindi #5
+      • turn 0 llm_response text_unmatched — text 'हello, आप सुबह 10 बजावट संगीत जी के द्वारा अपने अनुसंधान का अवधारणा करने के लिए आए हैं। कैसे मदद कर सकता हूं?' does not match '(?i)appointment'
+  ✗ bot.py appointment/switch_back_to_english #5
+      • turn 0 llm_response text_unmatched — text 'हाई, मैं आपको सुहासना चिकित्सा केंद्र से निर्दिष्ट तिथि के लिए आपकी अवधि को रिमिर्ड करने के लिए जानकारी दे रही हूं। आपको रविवार की 10:00 बजावत पर पहुंचना है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_confirm #6
+      • turn 0 llm_response text_unmatched — text 'हello, आपका नाम क्या है? रायो डॉक्टर से चुनौती दिलाने के लिए रवाना करने की जरूरत है, जो वenerable रवाना करने के लिए रवाना करने की जरूरत है, जो रवाना करने की जरूरत है, रवाना करने की जरूरत है, रवाना करन' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_reschedule #6
+      • turn 0 llm_response text_unmatched — text 'हालाँकि, मैं तुम्हाँ को सुनिल केपिक्लिटी चीन की जानकारी देने लिए तुम्हाँ फोन कर रहा हूँ। चाहिए तुम 10 बज को चार्टर राओ से पेपर कर जाओ।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_opt_out #6
+      • turn 0 llm_response text_unmatched — text 'हाई, मैं आपको सुजन्सिंग केंजल से फोन कर रही हूं। आपकी बीचनी रोहन डॉक्टर की 10 बजे रात की है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_confirm #6
+      • turn 0 llm_response text_unmatched — text 'हालांकि, मैं तुम्हाँ को संकेत देने के लिए फोन किया था। रायो डॉक्टर के साथ चुनौती का अच्छा दिन 10 बजे रात के लिए आएं।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_reschedule #6
+      • turn 0 llm_response text_unmatched — text 'हेलो, आपका नाम क्या है? आज रविवार 10 बजे डॉक्टर राओ से अपना अच्छा दवा नहीं लिया हैं?' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_opt_out #6
+      • turn 0 llm_response text_unmatched — text 'हाई, आप कैसे हैं? मैं आपको सुबह 10 बजे सुनिस्ट्रो केंजल में ड्र. राओ से एपिसोड का रिमिरेंज कर रही हूं।' does not match '(?i)appointment'
+  ✗ bot.py appointment/switch_to_hindi #6
+      • turn 0 llm_response text_unmatched — text 'हालाँकि, आपको यह जानकारी भी मिल सकती हैं कि यह दिन चारवती से 10 बजाई दूसरी रोज के लिए रोज़ाद रखा गया है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/switch_back_to_english #6
+      • turn 0 llm_response text_unmatched — text 'हाई, आज रवाना नहीं है, राओ से 10 बजावट का अच्छा करने के लिए मुझे जानकरण करना चाहती हूं।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_confirm #7
+      • turn 0 llm_response text_unmatched — text 'हालांकि, मैं आपकी सलाहदार श्री राओ से चर्चा के बारे में आपको संकेत देने के लिए फोन कर रहा हूँ। चर्चा 10 बजे रविवार के लिए है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_reschedule #7
+      • turn 0 llm_response text_unmatched — text 'हello, आपका नाम क्या है? रायो डॉक्टर से चुनौती होने के लिए रवाना करने के लिए यहाँ आपको 10 बजे रवाना करना जरूरी है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_opt_out #7
+      • turn 0 llm_response text_unmatched — text 'हालाँकी, मैं आपकी स्मिट्सन केलिंग कें डॉक्टर राओ से चुनौती हासिल कर रहा हूं, जो चुनौती करने के लिए रात 10 बजे का अगला अच्छा करना है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_confirm #7
+      • turn 0 llm_response text_unmatched — text 'हालांकि, मैं आपको सुबह 10 बजावille की यह चिकित्सा करने की जरूरत है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_reschedule #7
+      • turn 0 llm_response text_unmatched — text 'हाई, मैं आपको सुजन चिकित्सा केंद्र से फोन कर रही हूं। आपको राया ड्रेस कोने की 10 बजे की एपिसोडी है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_opt_out #7
+      • turn 0 llm_response text_unmatched — text 'हालाँकि, मैं आपको सुबह 10 बजावille की आपointment के लिए रिमिनर कर रहा हूं। Dr. राओं की सुबह 10 बजावille की आपointment की जानकारी।' does not match '(?i)appointment'
+  ✗ bot.py appointment/switch_to_hindi #7
+      • turn 0 llm_response text_unmatched — text 'हालांकि, मैं आपकी सलाह देने के लिए आह्वान करने के लिए आছैं। आपके निर्धारित चुनौती, चौदहवार्य रात्रि 10:00 बजे, डॉक्टर राओ से चुनौती है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/switch_back_to_english #7
+      • turn 0 llm_response text_unmatched — text 'हालांकि, अभिवादन करता हूं। आपको रायो डॉक्टर के 10 बजे वार्षिक परीक्षण के लिए एपिन्टम रखा गया है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_confirm #8
+      • turn 0 llm_response text_unmatched — text 'हाई, आप कैसे हैं? मैं आपको सुबह 10 बजे डॉ. रायो से एप्शनट रिमिनर कर रही हूं।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_reschedule #8
+      • turn 0 llm_response text_unmatched — text 'हालांकि, मैं आपकी सलाह देने के लिए आमंत्रित हूं। आपके डॉक्टर राओ की ये चुनौती 10 बजे रात के साथ है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_opt_out #8
+      • turn 0 llm_response text_unmatched — text 'हेलो, आपका नाम क्या है? मैं सुबह 10 बजावille को ड्रोआर से एप्पिनटम रिमिनिंग कर रही हूँ। आपका एप्पिनटम आज रविवार 10 बजावille है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_confirm #8
+      • turn 0 llm_response text_unmatched — text 'हाला तुम्हाँ कैसे हो? जैसा कि तुमने बताया है, तुम 10 बजावट सुबह डॉक्टर राओं से पास करना है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_reschedule #8
+      • turn 0 llm_response text_unmatched — text 'हello, आपका नाम क्या है? आज रविवार 10 बजे डॉक्टर राओ से एप्रिमेशन है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_opt_out #8
+      • turn 0 llm_response text_unmatched — text 'हाई, मैं आपका नाम जानता हूँ, राओ से एप्रिमेशन करने के लिए तुमने रात 10 बजे की डायरी में रखा था।' does not match '(?i)appointment'
+  ✗ bot.py appointment/switch_to_hindi #8
+      • turn 0 llm_response text_unmatched — text 'हello, आपका नाम क्या है? रायो सेक्युन्स केंजल में आपकी एप्रीटनिंग 10 बजे रायो रॉय से है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/switch_back_to_english #8
+      • turn 0 llm_response text_unmatched — text 'हallo, मैं शनिवाली चीनल के निजी क्लिनिक से हूं। आपको राओर डॉक्टर से चुनौती 10 बजे रात के एपिसायड जाना चाहिए।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_confirm #9
+      • turn 0 llm_response text_unmatched — text 'हालाँकि, आपको यह जानकारी भी मिल सकती हैं कि आज रविवार 10:00 बजावत प्रतियोगी क्लिनिक में आने की आपकी योजना है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_reschedule #9
+      • turn 0 llm_response text_unmatched — text 'हालि नमस्कार, मैं आपकी स्मिथसन चिकित्सा केंद्र की जांच के लिए व्यक्तिगत सहायता का पाठ्यपुस्तक हूँ। आपका अगला अच्छा दिन क्या है, 10 बजावट से ड्रोआ की सहायता करने के लिए?' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_opt_out #9
+      • turn 0 llm_response text_unmatched — text 'हाई, मैं आपको सुजिंस केंजल में सुनिश्चित करने के लिए फोन में आया हूँ। आपका अगला चुनौती 10 बजे डॉ. राओ से है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_confirm #9
+      • turn 0 llm_response text_unmatched — text 'हेलो, आपका नाम क्या है? आपके बीज़ डॉक्टर राओंसन के लिए सुबह 10 बजे का अच्छा अच्छा अवसर है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_reschedule #9
+      • turn 0 llm_response text_unmatched — text 'हाई, मैं आपको सुजन चीनल का फोन निरीक्षण करने से पहले जानकारी देने के लिए सलutation कर रहा हूं। आपके निरीक्षण चुंबकीय रोहनन के लिए रायो ड्रीज़ के बीच वैश्विक रोज़ 10 बजे है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_opt_out #9
+      • turn 0 llm_response text_unmatched — text 'हालाँकि, आपको दुकान सुडानस के चिकित्सा क्लिनिक के साथ एपिन्टमेंट रिमिनर के लिए एक फोन फॉलोअप करने के लिए फोन में जा रहा हूँ। चिकित्सा क्लिनिक में डॉ. राओ के साथ चुनौती 10 बजे के लिए एपिन्टमेंट है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/switch_to_hindi #9
+      • turn 0 llm_response text_unmatched — text 'हालाँकि, आपको चुनौती देना चाहिए।' does not match '(?i)appointment'
+  ✗ bot.py appointment/switch_back_to_english #9
+      • turn 0 llm_response text_unmatched — text 'हालांकि, मैं तुम्हाँ को सुनिश्चित करने के लिए जा रहा हूँ कि तुम 10 बजे सोमनाथ डॉक्टर के साथ मेक आप्पिंग करने की आपसी रिमिनिंग को अनुसंधान कर रहा हूँ।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_confirm #10
+      • turn 0 llm_response text_unmatched — text 'हello, आपका नाम क्या है? रवाना नहीं हैं, राओ से 10 बजावट दवा से मिलने के लिए।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_reschedule #10
+      • turn 0 llm_response text_unmatched — text 'हाई, मैं आपकी स्मिर्निक चाइल्ड की रोज़ाद बनावट की अवधि में हूँ। आपके निर्देशिका डॉ. राओ की एयरप्रोन्टिंग की 10 बज़ दिन में आने के लिए रोज़ाद बनावट करने के लिए हूँ।' does not match '(?i)appointment'
+  ✗ bot.py appointment/en_opt_out #10
+      • turn 0 llm_response text_unmatched — text 'हालाँकि, मैं तुम्हाँ को सोचने के लिए फोन कर रहा हूँ। रायो डॉक्टर के लिए चुनौती 10 बजाई पर चुनौती है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_confirm #10
+      • turn 0 llm_response text_unmatched — text 'हाला तुम्हाँ सुबह 10 बजे सुनिस्ट्रो केलेक्स वास्तुकाळी आयोजन करायचे ठेवा. Dr. रायो को पास करायचे ठेवा.' does not match '(?i)appointment'
+  ✗ bot.py appointment/hi_opt_out #10
+      • turn 0 llm_response text_unmatched — text 'हालांकि, मैं आपकी सलाह देने के लिए आहार कर रहा हूं। रविवार की 10:00 बजावूं वातावरण में डॉक्टर राओ से आपकी एप्रिन्टेंट करने की जरूरत है।' does not match '(?i)appointment'
+  ✗ bot.py appointment/switch_to_hindi #10
+      • turn 0 llm_response text_unmatched — text 'हालांकि, मैं तुम्हाँ को संकेत देने के लिए फोन कर रहा हूँ। रविवार की 10:00 बजावट पहले दूसरे दिन का अच्छा स्थान रहेगा।' does not match '(?i)appointment'
+  ✗ bot.py appointment/switch_back_to_english #10
+      • turn 0 llm_response text_unmatched — text 'हालांकि, मैं आपकी सलाह देने के लिए आपके लिए जा रहा हूं। आपके निर्धारित चुनौती, चौदहवार्ड 10 बजे, स्मिथसनिक केंディ में डॉक्टर राओ से चुनौती है।' does not match '(?i)appointment'
+
+  3/80 passed  ·  25m 10s
+  logs: ./results/runs/rep10-v2
+  results: ./results/runs/rep10-v2/results.jsonl
+

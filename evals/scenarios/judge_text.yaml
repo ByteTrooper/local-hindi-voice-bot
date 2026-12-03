@@ -1,0 +1,5 @@
+# Weak secondary judge: the same small local model that powers the bot.
+eval:
+  service: ollama
+  model: local
+  endpoint: http://127.0.0.1:8081/v1

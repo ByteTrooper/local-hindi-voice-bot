@@ -1,0 +1,4 @@
+# Python 3.12. Install the CPU torch wheel first:
+#   uv pip install --index-url https://download.pytorch.org/whl/cpu "torch==2.10.0+cpu"
+pipecat-ai[whisper,piper,runner,webrtc,daily,livekit,websocket,cli]
+kokoro>=0.9.4

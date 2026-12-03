@@ -1,0 +1,33 @@
+name: appointment_audio
+
+# Audio smoke test: the caller's speech is synthesized, so the bot's real
+# Whisper STT runs; the reply is judged on the TTS text (tts_response).
+
+scenarios:
+  - name: en_confirm_audio
+    user: !include ../user_audio.yaml
+    judge: !include ../judge_audio_en.yaml
+    turns:
+      - expect:
+          - event: tts_response
+            text_matches: ['(?i)sunrise']
+      - user: "Yes, I will be there."
+        expect:
+          - event: function_call
+            calls:
+              - name: confirm_appointment
+
+  - name: hi_confirm_audio
+    user: !include ../user_audio.yaml
+    judge: !include ../judge_audio_hi.yaml
+    turns:
+      - expect:
+          - event: tts_response
+            text_matches: ['(?i)sunrise']
+      - user: "जी हाँ, मैं गुरुवार को आ जाऊँगा।"
+        expect:
+          - event: function_call
+            calls:
+              - name: confirm_appointment
+          - event: tts_response
+            text_matches: ['[ऀ-ॿ]']

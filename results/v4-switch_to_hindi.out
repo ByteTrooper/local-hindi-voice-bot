@@ -1,0 +1,29 @@
+2026-12-03 09:57:39.196 | INFO     | pipecat:<module>:54 - ᓚᘏᗢ Pipecat 1.17.1.dev255 (Python 3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]) ᓚᘏᗢ
+Scripted scenarios:
+  appointment/switch_to_hindi:
+    user  -> modality: text
+    judge -> modality: text | eval: ollama/local
+
+Settings:
+  runs        -> 10 (1 eval x 10 attempts)
+  concurrency -> 1
+  recording   -> off
+
+  ✓ bot.py appointment/switch_to_hindi #1 (43116ms)
+  ✓ bot.py appointment/switch_to_hindi #2 (44068ms)
+  ✓ bot.py appointment/switch_to_hindi #3 (41235ms)
+  ✓ bot.py appointment/switch_to_hindi #4 (38602ms)
+  ✓ bot.py appointment/switch_to_hindi #5 (36810ms)
+  ✓ bot.py appointment/switch_to_hindi #6 (28050ms)
+  ✓ bot.py appointment/switch_to_hindi #7 (45864ms)
+  ✓ bot.py appointment/switch_to_hindi #8 (49095ms)
+  ✓ bot.py appointment/switch_to_hindi #9 (29096ms)
+  ✓ bot.py appointment/switch_to_hindi #10 (37604ms)
+
+  Pass rate:
+  bot.py  appointment/switch_to_hindi    10/10 (100%)  6m 36s
+
+  10/10 passed  ·  6m 36s
+  logs: ./results/runs/v4-switch_to_hindi
+  results: ./results/runs/v4-switch_to_hindi/results.jsonl
+
