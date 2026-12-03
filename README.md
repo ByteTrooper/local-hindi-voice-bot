@@ -4,6 +4,22 @@ A fully local Pipecat bot with no API keys and no spend. A fictional clinic call
 
 Design choice: the spoken confirmation after a tool call is a fixed EN/HI template, not a second LLM generation (see "Fixing the Hindi reply after a tool call"). The LLM still chooses the tool, its arguments, and every non-tool reply.
 
+## What this demonstrates
+
+- A cascaded STT -> LLM -> TTS voice pipeline on Pipecat that runs entirely on a CPU laptop, no API keys.
+- Tool calling with a small local model, measured with a repeatable scripted eval (exact checks, no LLM judge), including a failure found, root-caused and fixed (Hindi replies after tool calls).
+- Honest reporting: before/after tables, negative controls, and a limitations section.
+
+## Architecture
+
+```
+caller audio -> faster-whisper (STT) -> Qwen2.5-3B via llama-server (LLM, tools)
+                                            |-- tool call -> fixed EN/HI template reply
+                                            `-- text reply -> script router
+                                                   |-- Devanagari -> Piper (hi) \
+                                                   `-- otherwise  -> Kokoro (en) -> caller audio
+```
+
 | Stage | Component |
 | --- | --- |
 | STT | faster-whisper `small`, int8, language auto-detect |
@@ -122,3 +138,7 @@ A tool-using turn used to run the LLM twice (call, then spoken reply); now it ru
 ## Limitations
 
 CPU-only latency, English/Hindi only, one scenario family, 10 runs per scenario (a 95% interval on 10/10 is still roughly 70-100%), regex script detection checks language, not fluency or correctness of the Hindi, no judge-LLM pass was run, audio only 5 runs per scenario, synthetic caller audio, post-tool replies are fixed templates, romanised Hindi gets the English confirmation, no eval covers Hindi tool turn followed by an English tool turn (the code takes the latest user message, untested end to end).
+
+## License
+
+MIT, see LICENSE.
