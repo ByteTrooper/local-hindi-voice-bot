@@ -65,7 +65,7 @@ MANIFEST=$PWD/evals/manifest_negative.yaml evals/run.sh -n negative   # must fai
 
 ### Results
 
-Same 8 scenarios, 10 runs each, text modality. "Before" is the original bot (free-form reply after the tool, 80 runs); "after" is the current bot (80 runs, `results/v4-*.out`). No check was weakened: the scenario file is unchanged since the v3 sweep (its `hi_opt_out` reply check is the one added then).
+Same 8 scenarios, 10 runs each, text modality. "Before" is the original bot (free-form reply after the tool, 80 runs); "after" is the current bot (80 runs, `results/raw/v4-*.out`). No check was weakened: the scenario file is unchanged since the v3 sweep (its `hi_opt_out` reply check is the one added then).
 
 | Scenario | Before | After |
 | --- | --- | --- |
@@ -104,7 +104,7 @@ What the template trades off:
 
 Earlier prompt-only attempts, for the record (all with checks unchanged, all worse and reverted):
 - v2 (explicit "that sentence must be Hindi in Devanagari"): 3/80 overall; garbled Devanagari even for English calls.
-- v3 (shorter reminder): hi_confirm 0/10, hi_reschedule 0/10, hi_opt_out 0/10, switch_back_to_english 8/10. The v2 prompt is kept in `results/bot-v2-prompt.py.txt`.
+- v3 (shorter reminder): hi_confirm 0/10, hi_reschedule 0/10, hi_opt_out 0/10, switch_back_to_english 8/10. The v2 prompt is kept in `results/raw/bot-v2-prompt.py.txt`.
 
 ### Audio-mode test (STT and TTS in the loop)
 
